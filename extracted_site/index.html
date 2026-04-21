@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Harkynb Production - Local Preview</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 2rem; background: #0f172a; color: #e2e8f0; }
+      .card { max-width: 800px; margin: auto; padding: 1.5rem; background: #111827; border-radius: 12px; border: 1px solid #334155; }
+      a { color: #60a5fa; }
+      code { background: #1f2937; padding: .15rem .35rem; border-radius: 6px; }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Harkynb Production</h1>
+      <p>
+        This is a local live placeholder. The target URL is currently blocked from this environment with
+        <code>403 Forbidden</code> during tunnel connection, so full source extraction could not be completed here.
+      </p>
+      <p>
+        Run <code>python3 scripts/mirror_site.py --url "https://qvr7housw4ko6.ok.kimi.link/" --out extracted_site</code>
+        from a network that can access the URL, then serve it with
+        <code>python3 -m http.server 4173 --directory extracted_site</code>.
+      </p>
+      <p>
+        Original URL: <a href="https://qvr7housw4ko6.ok.kimi.link/">qvr7housw4ko6.ok.kimi.link</a>
+      </p>
+    </div>
+  </body>
+</html>
